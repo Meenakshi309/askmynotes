@@ -1,0 +1,5 @@
+Operating Systems
+
+A deadlock happens when a set of processes wait for each other forever, each holding a resource another one needs. Four conditions must all hold: mutual exclusion, hold and wait, no preemption and circular wait. Breaking any one of them prevents deadlock.
+
+Virtual memory lets a program use a larger address space than the physical RAM. The operating system keeps some pages in RAM and moves others to disk. A page fault happens when a program touches a page that is not in RAM.

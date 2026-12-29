@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f5fb; color: #1b1d2a; line-height: 1.6; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+header h1 { margin: 0; }
+header p { margin: 0 0 8px; color: #5b6075; }
+.badge { font-size: 13px; background: #e4e6ff; padding: 3px 10px; border-radius: 99px; }
+.card { background: white; border-radius: 16px; padding: 20px; margin-top: 20px; box-shadow: 0 4px 20px #0000000d; }
+h2 { margin-top: 0; font-size: 18px; }
+ul { list-style: none; padding: 0; margin-bottom: 0; }
+li { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid #eee; padding: 8px 0; overflow-wrap: anywhere; }
+small { color: #6b7085; }
+.upload { display: inline-block; cursor: pointer; border: 2px dashed #5661d8; color: #3d47b8; padding: 10px 16px; border-radius: 10px; font-weight: 600; }
+.upload input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.upload:focus-within { outline: 3px solid #aab0ff; }
+form { display: flex; gap: 8px; }
+form input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #ccd; border-radius: 10px; font: inherit; }
+button { background: #4650c8; color: white; border: 0; border-radius: 10px; padding: 0 20px; font: inherit; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+button.link { background: none; color: #b3261e; padding: 0; }
+.answer { white-space: pre-wrap; font-size: 17px; }
+.muted { color: #6b7085; }
+.error { color: #b3261e; }
+blockquote { margin: 10px 0; padding: 8px 14px; border-left: 4px solid #2e9e5b; background: #eefaf2; }
+blockquote small { display: block; }

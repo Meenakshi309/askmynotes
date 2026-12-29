@@ -1,0 +1,10 @@
+[
+  "A deadlock happens when a set of processes wait for each other forever, each holding a resource another needs.",
+  "Virtual memory lets a program use more address space than the physical RAM by moving pages to disk.",
+  "A database index makes lookups faster, but it uses extra storage and slows down inserts and updates.",
+  "Normalization organises tables to reduce duplicate data and avoid update anomalies.",
+  "TCP is reliable and ordered. UDP sends datagrams without guaranteeing delivery.",
+  "DNS translates a domain name into an IP address.",
+  "Encapsulation hides the internal state of an object behind its methods.",
+  "A hash table gives average constant time lookup by computing an index from the key."
+]

@@ -1,0 +1,12 @@
+[
+  { "q": "What is a deadlock?", "expect": 0 },
+  { "q": "How can a program use more memory than the computer has?", "expect": 1 },
+  { "q": "What is the downside of adding an index?", "expect": 2 },
+  { "q": "How do we stop the same information being stored twice?", "expect": 3 },
+  { "q": "Which protocol may lose packets?", "expect": 4 },
+  { "q": "How does a website name become a numeric address?", "expect": 5 },
+  { "q": "Why keep an object's fields private?", "expect": 6 },
+  { "q": "Which data structure finds a value by its key quickly?", "expect": 7 },
+  { "q": "Who won the 2011 cricket world cup?", "expect": null },
+  { "q": "What is the boiling point of nitrogen?", "expect": null }
+]
