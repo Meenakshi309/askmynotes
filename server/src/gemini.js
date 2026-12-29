@@ -1,12 +1,17 @@
 import { config } from './config.js';
 
-async function call(path, body) {
+async function call(path, body, attempt = 1) {
   const res = await fetch(`${config.baseUrl}/${path}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': config.apiKey },
     body: JSON.stringify(body),
     signal: AbortSignal.timeout(45000),
   });
+  if ([429, 503].includes(res.status) && attempt < 4) {
+    console.warn(`Gemini busy (${res.status}), retrying...`);
+    await new Promise((r) => setTimeout(r, attempt * 5000));
+    return call(path, body, attempt + 1);
+  }
   if (!res.ok) throw new Error(`Gemini API error ${res.status}: ${(await res.text()).slice(0, 200)}`);
   return res.json();
 }
